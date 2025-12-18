@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function isPrime(){
+        let input= prompt('Enter number');
+        let number= parseInt(input);
+        if(number <2)
+            return false;
+      for(let i =2;i<=Math.sqrt(number);i++){
+          if(number%i==0){
+              alert("khon phai so nguyen to");
+
+          }
+      }
+      alert("Day la so nt");
+    }
+    document.write(isPrime())
+
+</script>
+</body>
+</html>
